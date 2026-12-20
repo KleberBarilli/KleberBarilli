@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kleber&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 12, Total Commits  : 9545, Total PRs: 2771, Total PRs Merged: 2613, Merged PRs Percentage: 94.30, Total Issues: 1910, Contributed to (last year): 24</desc>
+        <desc id="descId">Total Stars Earned: 12, Total Commits  : 9546, Total PRs: 2773, Total PRs Merged: 2614, Merged PRs Percentage: 94.27, Total Issues: 1910, Contributed to (last year): 24</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.87838643633502;
+        stroke-dashoffset: 89.87834758264643;
       }
     }
   
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >94.30 %</text>
+      >94.27 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
