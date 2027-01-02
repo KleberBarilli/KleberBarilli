@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kleber&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 12, Total Commits  : 9892, Total PRs: 2914, Total PRs Merged: 2751, Merged PRs Percentage: 94.41, Total Issues: 2065, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 12, Total Commits  : 9892, Total PRs: 2914, Total PRs Merged: 2751, Merged PRs Percentage: 94.41, Total Issues: 2067, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
